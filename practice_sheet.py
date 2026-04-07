@@ -14,8 +14,7 @@ def two_sum():
     for i,num in enumerate(nums):
         needed=target-num
         if needed in seen:
-            return i,seen[needed]
+            return seen[needed],i
         seen[num]=i
-
     return False
 print(two_sum())
