@@ -1,6 +1,6 @@
 def max_profit():
     prices = [7,1,5,3,6,4]
-
+#inf is infinity
     min_price = float('inf')
     max_profit = 0
 
